@@ -16,8 +16,16 @@ Simple Pom saves the scheduled end time. If I start a 25-minute session at 9:00 
 
 I built the interface in React and store tasks, timer state and session history in the browser’s IndexedDB database. You can refresh the page and pick up where you left off without signing in. Each browser keeps its own history, so a session on a laptop won’t appear on a phone.
 
+If another tab saves first, Simple Pom warns me when I try to save and keeps me from overwriting that work. I can download a backup of my unsaved changes before I reload.
+
 ## Try a focus session
 
 Add a task, start a focus session and switch tabs. Return a few minutes later and refresh the page. Check the countdown, then let the timer finish and look for your task in **Today**.
+
+## Switch tasks in Track
+
+Choose **Track**, type “Review launch notes” and press **Start**. Let the timer run, then pause it and reload the page. Choose **Resume**, type “Prepare slides” and press **Enter** to switch tasks.
+
+After a few seconds, choose **Stop & save**. You’ll see both tasks in **Today**, with the pause left out of your time on the launch notes.
 
 *Technical overview. Source code is private.*
